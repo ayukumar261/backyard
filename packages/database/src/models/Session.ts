@@ -93,11 +93,10 @@ SessionSchema.index({ sessionToken: 1, isActive: 1 });
 SessionSchema.index({ expires: 1, isActive: 1 });
 
 // Pre-save middleware to update lastAccessedAt
-SessionSchema.pre('save', function (next) {
+SessionSchema.pre('save', function () {
   if (this.isModified() && !this.isNew) {
     this.lastAccessedAt = new Date();
   }
-  next();
 });
 
 // Static method to find active sessions for a user

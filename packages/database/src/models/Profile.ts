@@ -265,11 +265,10 @@ ProfileSchema.index({ class: 1 });
 ProfileSchema.index({ house: 1 });
 
 // Pre-save middleware to update timestamps
-ProfileSchema.pre('save', function (next) {
+ProfileSchema.pre('save', function () {
   if (this.isModified() && !this.isNew) {
     this.updatedAt = new Date();
   }
-  next();
 });
 
 // Static method to find profile by userId
