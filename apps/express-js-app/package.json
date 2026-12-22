@@ -14,17 +14,17 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.901.0",
-    "@aws-sdk/lib-storage": "^3.903.0",
+    "@aws-sdk/client-s3": "^3.1195.0",
+    "@aws-sdk/lib-storage": "^3.1195.0",
     "@repo/database": "workspace:*",
     "cookie-parser": "^1.4.6",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
-    "express": "^4.18.2",
-    "mongoose": "^8.0.0",
-    "morgan": "^1.10.1",
-    "multer": "^2.0.2",
-    "stytch": "^12.41.0"
+    "express": "^4.22.3",
+    "mongoose": "^9.13.6",
+    "morgan": "^1.12.1",
+    "multer": "^2.5.0",
+    "stytch": "^12.43.1"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",

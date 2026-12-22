@@ -30,7 +30,7 @@ External services it talks to:
 
 ### 1. Prerequisites
 
-- Node.js 18+
+- Node.js 24
 - pnpm 9 (`npm install -g pnpm@9`)
 - A MongoDB connection string, a Stytch project, and a Cloudflare R2 bucket (Logo.dev keys are optional)
 

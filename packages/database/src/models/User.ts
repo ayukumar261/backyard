@@ -38,11 +38,10 @@ const UserSchema = new Schema<IUser>(
 );
 
 // Pre-save middleware to update timestamps
-UserSchema.pre('save', function (next) {
+UserSchema.pre('save', function () {
   if (this.isModified() && !this.isNew) {
     this.updatedAt = new Date();
   }
-  next();
 });
 
 // Static method to find user by email
